@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Draft Method</title>
+<meta name="description" content="The Draft Method by Shamendra Sirisena. Open it. Share it. Solve it. How to untangle any complex problem, using the way the best software teams work. Coming to Kindle in January 2027.">
+<meta property="og:title" content="The Draft Method by Shamendra Sirisena">
+<meta property="og:description" content="Rough drafts, real solutions. How to untangle any complex problem. Coming to Kindle, January 2027.">
+<meta property="og:image" content="assets/cover.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident author site for a practical non-fiction book
+   IDEA the book itself and its rough-book pages: warm paper, ink, one cinnamon pencil
+   PICTURE the cover on the desk, then three draft cards v1 to v3 as the method in one glance
+   COLOUR paper #F7F5F0, ink #16181D, cinnamon #C8502A, card white; night: ink-blue paper
+   TYPE DM Serif Display for titles, Inter for text
+   LAYOUT laptop: cover left, pitch and signup right; phone: title, cover, signup */
+:root{color-scheme:light dark;--bg:light-dark(#F7F5F0,#14161B);--paper:light-dark(#FFFFFF,#1C1F26);--ink:light-dark(#16181D,#EEEBE4);--soft:light-dark(#4A4D55,#B9B6AE);--line:light-dark(#DCD5C8,#343844);--acc:light-dark(#C8502A,#E5784A);--band:light-dark(#EFE9DF,#191C22);--shadow:light-dark(#E6DFD2,#0C0D10)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'DM Serif Display',Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:26px}
+p{margin:0 0 14px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(48px,6vw,96px) max(5vw,16px)}
+.alt{background:var(--band)}
+.lead{font-size:20px;color:var(--soft);max-width:60ch}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap;padding:12px max(5vw,16px)}
+.brand{font-family:'DM Serif Display',serif;font-size:24px;text-decoration:none;margin-right:auto}
+.nav nav{display:flex;gap:20px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;font-size:15px;font-weight:500;color:var(--soft)}
+.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.ghost{background:transparent;color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,5vw,80px);align-items:center}
+.book{position:relative;padding:24px 0 40px}
+.book img{width:min(100%,430px);height:auto;margin:0 auto;border-radius:4px 10px 10px 4px;box-shadow:-10px 0 0 -4px color-mix(in srgb,var(--ink) 18%,transparent),0 30px 50px -20px rgba(20,18,15,.45),0 2px 0 var(--line);transform:rotate(-2deg)}
+.book::after{content:"";position:absolute;left:12%;right:12%;bottom:18px;height:22px;background:radial-gradient(closest-side,rgba(0,0,0,.18),transparent);z-index:-1}
+.promise{font-family:'DM Serif Display',serif;font-style:italic;font-size:clamp(24px,2.6vw,32px);color:var(--acc);margin:0 0 10px}
+.hero h1{font-size:clamp(56px,7.6vw,104px);line-height:.95}
+.sub{font-size:22px;font-weight:700;margin:22px 0 2px}
+.sub2{font-size:19px;color:var(--soft);margin-bottom:22px}
+.by{font-weight:700;letter-spacing:.06em;margin:0 0 22px}
+.signup{background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:20px;box-shadow:6px 8px 0 var(--shadow);max-width:560px}
+.signup label{display:block;font-weight:600;margin-bottom:8px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row input{flex:1 1 220px;min-height:48px;font:16px Inter,sans-serif;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.note{font-size:14px;color:var(--soft);margin:10px 0 0}
+.done{display:none;font-weight:600;margin:8px 0 0}
+.versions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.5vw,32px);margin-top:36px}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:14px;padding:18px 20px 20px;box-shadow:6px 8px 0 var(--shadow)}
+.card:nth-child(1){transform:rotate(-2deg)}
+.card:nth-child(2){transform:rotate(1deg)}
+.card .v{font-weight:800;color:var(--acc);font-size:20px}
+.card svg{width:100%;height:auto;aspect-ratio:260/120;display:block;margin:6px 0 12px}
+.card svg path{fill:none;stroke:var(--ink);stroke-linecap:round;stroke-linejoin:round}
+.card .arrow path{stroke:var(--acc);stroke-width:7}
+.card h3{font-size:24px;margin-bottom:6px}
+.card p{color:var(--soft);font-size:16px;margin:0}
+.draw{stroke-dasharray:240;stroke-dashoffset:240;animation:draw 1.6s .6s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.promises{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pr{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+.pr h3{font-size:28px;color:var(--acc)}
+.pr p{font-size:16px;color:var(--soft);margin:6px 0 0}
+.pr small{display:block;margin-top:10px;font-size:14px;font-weight:600;color:var(--ink)}
+.loop{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative}
+.loop::before{content:"";position:absolute;left:10%;right:10%;top:34px;height:2px;background:var(--ink)}
+.loop li{position:relative;text-align:center;padding:0 8px}
+.loop .l{position:relative;display:grid;place-items:center;width:68px;height:68px;margin:0 auto 12px;border-radius:50%;background:var(--paper);border:2px solid var(--ink);font-family:'DM Serif Display',serif;font-size:32px}
+.loop li:nth-child(3) .l{background:var(--acc);border-color:var(--acc);color:#fff}
+.loop b{display:block;font-size:18px}
+.loop span{display:block;font-size:15px;color:var(--soft);margin-top:4px}
+.again{text-align:center;margin-top:18px;font-weight:600;color:var(--acc)}
+.inside{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:14px;margin:28px 0 40px}
+.fact{border-top:2px solid var(--ink);padding-top:12px}
+.fact strong{display:block;font-family:'DM Serif Display',serif;font-size:40px;font-weight:400;line-height:1}
+.fact span{color:var(--soft);font-size:16px}
+.toc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.toc h3{font-size:22px;margin-bottom:8px}
+.toc ol{margin:0;padding-left:1.2em;color:var(--soft);font-size:15px}
+.toc li{margin-bottom:6px}
+.excerpt{background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:clamp(22px,4vw,44px);box-shadow:8px 10px 0 var(--shadow);font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.65;max-width:760px}
+.excerpt p{margin-bottom:16px}
+.quote{font-family:'DM Serif Display',serif;font-size:clamp(28px,3.4vw,40px);line-height:1.15;margin:0 0 12px}
+.cite{color:var(--soft);font-size:15px}
+.author{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.photo{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px;border:2px solid var(--ink);box-shadow:6px 8px 0 var(--shadow)}
+.path{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px;padding:0;list-style:none}
+.path li{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;font-size:15px;white-space:nowrap}
+.launch{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px;margin-top:24px}
+.ed{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px}
+.ed .when{font-weight:700;color:var(--acc);font-size:15px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:18px;min-height:44px;display:flex;align-items:center}
+.faq details p{color:var(--soft);margin:8px 0 0}
+.final{background:var(--ink);color:var(--bg);text-align:center}
+.final h2{margin-bottom:12px}
+.final .lead{color:color-mix(in srgb,var(--bg) 80%,var(--ink));margin:0 auto 24px}
+.final .signup{margin:0 auto;text-align:left;color:var(--ink)}
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media (max-width:900px){.hero,.split{grid-template-columns:minmax(0,1fr)}.toc{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .text{order:-1}}
+@media (max-width:720px){.versions{grid-template-columns:minmax(0,1fr)}.card:nth-child(n){transform:none}.loop{grid-template-columns:minmax(0,1fr);gap:14px}.loop::before{left:33px;right:auto;top:10px;bottom:10px;width:2px;height:auto}.loop li{display:grid;grid-template-columns:68px minmax(0,1fr);gap:14px;text-align:left;align-items:center;padding:0}.loop .l{margin:0}.again{text-align:left}.promises{grid-template-columns:minmax(0,1fr)}.author{grid-template-columns:minmax(0,1fr)}.photo{width:min(100%,260px)}.book img{width:min(72%,280px)}.nav nav{display:none}}
+@media (max-width:480px){.toc{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#top">The Draft Method</a>
+<nav aria-label="Sections"><a href="#method">The method</a><a href="#inside">Inside the book</a><a href="#author">Author</a><a href="#faq">FAQ</a></nav>
+<a class="btn" href="#join">Join the launch list</a>
+</div></header>
+
+<main id="top">
+<section class="band"><div class="wrap hero">
+<div class="book"><img src="assets/cover.jpg" alt="Cover of The Draft Method by Shamendra Sirisena: three cards marked v1, v2 and v3 show a tangle becoming a clean arrow" width="1200" height="1920"></div>
+<div class="text">
+<p class="promise">Rough drafts, real solutions</p>
+<h1>The Draft Method</h1>
+<p class="sub">Open It. Share It. Solve It.</p>
+<p class="sub2">How to Untangle Any Complex Problem</p>
+<p class="by">By Shamendra Sirisena</p>
+<p class="lead">Hard problems don’t fit in one head. This short, practical book shows you how the best software teams solve critical problems, by working in the open, together, one version at a time, and how to use the same method on your career, your business and your life.</p>
+<form class="signup" id="join" data-form>
+<label for="email-top">Be the first to read it. Out on Kindle in January 2027.</label>
+<div class="row"><input id="email-top" type="email" name="email" placeholder="you@example.com" autocomplete="email" required><button class="btn" type="submit">Notify me</button></div>
+<p class="note">One email when the book is out. Unsubscribe any time.</p>
+<p class="done" role="status"></p>
+</form>
+</div>
+</div></section>
+
+<section class="band alt" aria-labelledby="v-title"><div class="wrap">
+<h2 id="v-title">Every solution starts as a rough draft.</h2>
+<p class="lead">Most of us hide hard problems until we have the answer. Great teams do the opposite. They show the problem early, improve it together and let it get better, version by version.</p>
+<div class="versions">
+<article class="card"><span class="v">v1</span><svg viewBox="0 0 260 120" aria-hidden="true"><path d="M130.0 80.1 L153.2 91.1 L174.9 98.7 L193.6 101.9 L208.1 100.5 L217.5 94.6 L221.2 84.8 L219.1 72.3 L211.6 58.5 L199.1 44.8 L182.9 32.7 L164.0 23.8 L144.0 18.8 L124.1 18.4 L105.7 22.6 L90.0 31.0 L78.0 42.6 L70.2 56.1 L66.8 70.1 L67.8 82.9 L72.8 93.2 L80.9 99.8 L91.4 102.0 L103.1 99.5 L115.0 92.6 L126.1 82.1 L135.5 69.2 L142.7 55.2 L147.3 41.8 L149.2 30.3 L148.6 22.2 L146.0 18.3 L142.0 19.0 L137.4 24.2 L132.9 33.5 L129.4 45.6 L127.5 59.4 L127.5 73.2 L129.7 85.6 L134.0 95.1 L140.0 100.7 L147.3 101.8 L154.9 98.3 L162.2 90.5 L168.0 79.3 L171.7 66.0 L172.6 52.0 L170.0 38.9 L163.9 28.1 L154.2 20.9 L141.6 18.0 L126.6 19.8 L110.3 26.1 L93.8 36.1 L78.3 48.7 L65.2 62.7 L55.4 76.3 L50.0 88.1 L49.7 96.8 L54.5 101.4 L64.6 101.4 L79.4 96.8 L98.0 88.2 L119.2 76.4 L141.8 62.7 L164.1 48.8 L184.7 36.1 L202.2 26.1 L215.2 19.8 L223.0 18.0 L224.9 20.9 L220.9 28.1 L211.1 38.8 L196.4 51.9 L177.8 65.9 L156.5 79.2 L134.0 90.4 L111.8 98.3 L91.5 101.8 L74.3 100.8 L61.2 95.2 L53.1 85.7 L50.1 73.3 L52.3 59.5 L59.3 45.7 L70.2 33.5 L84.2 24.3 L99.9 19.0 L116.3 18.3 L131.9 22.2 L145.9 30.3 L157.2 41.7 L165.3 55.1 L170.0 69.1 L171.1 82.1 L169.2 92.6 L164.6 99.5 L158.3 102.0 L151.0 99.8 L143.7 93.3 L137.1 83.0 L132.1 70.2 L128.9 56.2 L127.9 42.7 L128.9 31.1 L131.8 22.7 L136.0 18.4 L140.7 18.8 L145.2 23.7 L148.7 32.7 L150.5 44.7 L150.0 58.4 L146.9 72.3 L141.0 84.8 L132.6 94.5 L122.1 100.5 L110.3 101.9 L98.0 98.7 L86.4 91.2 L76.5 80.2 L69.3 67.0 L65.7 53.0 L66.3 39.8 L71.4 28.8 L80.9 21.3 L94.5 18.1 L111.5 19.5 L130.8 25.5 L151.1 35.2 L171.1 47.8 L180.5 54.6" stroke-width="3.5"/></svg><h3>Tangled and hidden</h3><p>The problem lives in one head. Every thread pulls on every other one.</p></article>
+<article class="card"><span class="v">v2</span><svg viewBox="0 0 260 120" aria-hidden="true"><path d="M20.0 60.0 L23.7 66.4 L27.4 72.3 L31.1 77.2 L34.8 81.1 L38.5 83.7 L42.2 84.9 L45.9 84.6 L49.6 83.1 L53.3 80.3 L57.0 76.5 L60.7 72.0 L64.4 67.0 L68.1 61.8 L71.8 56.7 L75.5 52.1 L79.2 48.1 L82.9 44.9 L86.6 42.7 L90.3 41.5 L93.9 41.4 L97.6 42.4 L101.3 44.2 L105.0 46.9 L108.7 50.1 L112.4 53.7 L116.1 57.4 L119.8 61.1 L123.5 64.5 L127.2 67.4 L130.9 69.7 L134.6 71.4 L138.3 72.3 L142.0 72.4 L145.7 71.9 L149.4 70.7 L153.1 69.0 L156.8 67.0 L160.5 64.7 L164.2 62.4 L167.9 60.1 L171.6 58.1 L175.3 56.4 L179.0 55.0 L182.7 54.2 L186.4 53.7 L190.1 53.7 L193.8 54.1 L197.5 54.8 L201.2 55.7 L204.9 56.8 L208.6 57.9 L212.3 58.9 L216.0 59.7 L219.7 60.4 L223.4 60.8 L227.1 60.9 L230.8 60.9 L234.5 60.6 L238.2 60.2 L240.0 60.0" stroke-width="4"/></svg><h3>Shared and shaped</h3><p>It’s on the table as a draft. Other minds spot what you missed.</p></article>
+<article class="card"><span class="v">v3</span><svg class="arrow" viewBox="0 0 260 120" aria-hidden="true"><path class="draw" d="M 20 60 L 225 60"/><path d="M 208 44 L 230 60 L 208 76"/></svg><h3>Clear and live</h3><p>A small, reversible version goes live. Reality teaches you what v4 needs.</p></article>
+</div>
+</div></section>
+
+<section class="band" id="method" aria-labelledby="m-title"><div class="wrap">
+<div class="split">
+<div>
+<h2 id="m-title">Four promises from the best software teams.</h2>
+<p class="lead">Software engineers solve complex, high-stakes problems every day. Their habits work just as well on problems that have nothing to do with code.</p>
+<p>A draft is something you are willing to show before it’s ready. In the book, every draft keeps four promises, each borrowed from an engineering habit and from a lesson far older than software.</p>
+</div>
+<div class="promises">
+<div class="pr"><h3>Open</h3><p>Show the problem before you have the answer.</p><small>From the draft pull request</small></div>
+<div class="pr"><h3>Live</h3><p>Nothing is final, not the problem and not the fix.</p><small>From versions and updates</small></div>
+<div class="pr"><h3>Together</h3><p>Many minds, one shared draft.</p><small>From code review and pairing</small></div>
+<div class="pr"><h3>Fast</h3><p>Small versions, often, beat one big leap.</p><small>From small, frequent releases</small></div>
+</div>
+</div>
+<h2 style="margin-top:clamp(48px,6vw,84px)">Five steps you can run on any problem.</h2>
+<ol class="loop">
+<li><span class="l">D</span><div><b>Declare</b><span>Write the problem down: what, who, what better looks like, what you can spend.</span></div></li>
+<li><span class="l">R</span><div><b>Rough out</b><span>Sketch three ways forward: safe, bold and strange.</span></div></li>
+<li><span class="l">A</span><div><b>Audit</b><span>Look honestly, together, against what you declared.</span></div></li>
+<li><span class="l">F</span><div><b>Fold back</b><span>Turn every lesson into a rule, a test or a better problem.</span></div></li>
+<li><span class="l">T</span><div><b>Take it live</b><span>Go small and reversible, with a way back.</span></div></li>
+</ol>
+<p class="again">Then begin again. Solved is a version, not a destination.</p>
+</div></section>
+
+<section class="band alt" id="inside" aria-labelledby="i-title"><div class="wrap">
+<h2 id="i-title">Inside the book</h2>
+<p class="lead">Written to be finished in one sitting, and used for years after. Each chapter has one idea, one simple graph and a Keep This box with a rule to remember and one thing to try this week.</p>
+<div class="inside">
+<div class="fact"><strong>15</strong><span>short chapters in four parts</span></div>
+<div class="fact"><strong>70 min</strong><span>to read, about one short flight</span></div>
+<div class="fact"><strong>30 min</strong><span>quick start: run your first draft on a real problem</span></div>
+<div class="fact"><strong>32</strong><span>hand-drawn sketches and simple graphs</span></div>
+</div>
+<div class="toc">
+<div><h3>Part I. The fundamentals</h3><ol><li>Hard problems don’t fit in one head</li><li>The fair copy trap</li><li>The draft mindset</li></ol></div>
+<div><h3>Part II. The four promises</h3><ol start="4"><li>Open: put the problem on the table</li><li>Live: nothing is permanent</li><li>Together: many minds, one draft</li><li>Fast: small versions solve big problems</li></ol></div>
+<div><h3>Part III. The DRAFT loop</h3><ol start="8"><li>Declare: write the problem down</li><li>Rough out: three ways forward</li><li>Audit: see it together, honestly</li><li>Fold back: let the problem teach you</li><li>Take it live: small, real, reversible</li></ol></div>
+<div><h3>Part IV. Living in drafts</h3><ol start="13"><li>Drafting life’s hardest problems</li><li>When drafting goes wrong</li><li>Happy with this draft</li></ol><p style="font-size:15px;color:var(--soft);margin-top:10px">Plus: Ten Hard Problems, Drafted (ten careers, one method), Your First Draft in 30 Minutes, the Draft Card and the Draft Journal.</p></div>
+</div>
+</div></section>
+
+<section class="band" aria-labelledby="e-title"><div class="wrap split">
+<div>
+<h2 id="e-title">Read how it begins.</h2>
+<p class="lead">From the introduction, “The Rough Book”.</p>
+<p class="quote">“Sometimes, beginning is how you become ready.”</p>
+<p class="cite">From Chapter 12, Take It Live</p>
+</div>
+<div class="excerpt">
+<p>In many classrooms across South Asia, children keep two kinds of notebook.</p>
+<p>The first is the fair copy. It is neat. The handwriting is careful, the margins are ruled and nothing is crossed out. This is the book the teacher marks.</p>
+<p>The second is the rough book. It is a mess: sums worked out three times, half-drawn maps, ideas started and abandoned. Nobody grades it. Nobody is supposed to see it.</p>
+<p>And yet the rough book is where the thinking happened. The fair copy only recorded the answer.</p>
+</div>
+</div></section>
+
+<section class="band alt" id="author" aria-labelledby="a-title"><div class="wrap author">
+<img class="photo" src="assets/author.jpg" alt="Shamendra Sirisena" width="720" height="720" loading="lazy">
+<div>
+<h2 id="a-title" style="margin-bottom:18px">About the author</h2>
+<p>Shamendra Sirisena is a software engineer and entrepreneur based in Stockholm, Sweden. As a lead developer in Singapore, he helped solve critical problems in fintech and banking and led engineering teams across four countries.</p>
+<p>He co-founded ChatterBox, a digital storytelling startup that became a global semi-finalist in the Google Business Groups Stories Contest. Today he builds new ventures and mentors founders. He grew up in southern Sri Lanka.</p>
+<p><em>The Draft Method</em> is his first book.</p>
+<a class="btn ghost" href="https://www.linkedin.com/in/shamendrasiri/">Follow on LinkedIn</a>
+</div>
+</div></section>
+
+<section class="band" aria-labelledby="l-title"><div class="wrap">
+<h2 id="l-title">Launch and editions</h2>
+<div class="launch">
+<div class="ed"><p class="when">January 2027</p><h3>The Draft Method</h3><p>The core book for anyone facing a hard problem. Kindle edition first.</p></div>
+<div class="ed"><p class="when">Next</p><h3>The Draft Method for Software Teams</h3><p>The method taken back to where it came from: the full engineering playbook for code, teams and AI.</p></div>
+</div>
+</div></section>
+
+<section class="band alt faq" id="faq" aria-labelledby="f-title"><div class="wrap" style="max-width:860px">
+<h2 id="f-title">Questions</h2>
+<details open><summary>Who is this book for?</summary><p>Anyone stuck on a problem with many moving parts: a career crossroads, a business that isn’t working, a family decision, a team that keeps having the same argument.</p></details>
+<details><summary>Do I need to know anything about software?</summary><p>No. Every engineering idea is explained in plain words. Software is where the method comes from, not what it’s about.</p></details>
+<details><summary>How long does it take to read?</summary><p>About 70 minutes. Each chapter takes around five minutes, and the 30-minute quick start lets you use the method the same day.</p></details>
+<details><summary>When and where can I get it?</summary><p>The Kindle edition launches in January 2027. Join the launch list and you’ll get one email the day it’s out.</p></details>
+<details><summary>Is there an edition for software teams?</summary><p>Yes, it’s next: The Draft Method for Software Teams. The launch list will hear about it first.</p></details>
+</div></section>
+
+<section class="band final" aria-labelledby="j-title"><div class="wrap">
+<h2 id="j-title">Your next solution starts with a rough draft.</h2>
+<p class="lead">Join the launch list and be among the first to read The Draft Method.</p>
+<form class="signup" data-form>
+<label for="email-end">Your email</label>
+<div class="row"><input id="email-end" type="email" name="email" placeholder="you@example.com" autocomplete="email" required><button class="btn" type="submit">Notify me</button></div>
+<p class="note">One email at launch. Unsubscribe any time.</p>
+<p class="done" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2027 Shamendra Sirisena · thedraftmethod.com</span><a href="https://www.linkedin.com/in/shamendrasiri/">LinkedIn</a></div></footer>
+
+<script>
+{
+  /* Paste your newsletter provider's form URL here (for example from Buttondown, Kit or Mailchimp).
+     While it is empty, the form explains that signups are not open yet instead of pretending to subscribe. */
+  const FORM_ACTION = "";
+  for (const f of document.querySelectorAll("[data-form]")) {
+    f.addEventListener("submit", e => {
+      const msg = f.querySelector(".done");
+      if (FORM_ACTION) { f.action = FORM_ACTION; f.method = "post"; return; }
+      e.preventDefault();
+      msg.textContent = "Thank you. The launch list opens very soon; until then, follow Shamendra on LinkedIn for updates.";
+      msg.style.display = "block";
+    });
+  }
+}
+</script>
+</body>
+</html>
