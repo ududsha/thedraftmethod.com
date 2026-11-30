@@ -258,7 +258,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 {
   /* Paste your newsletter provider's form URL here (for example from Buttondown, Kit or Mailchimp).
      While it is empty, the form explains that signups are not open yet instead of pretending to subscribe. */
-  const FORM_ACTION = "https://buttondown.com/thedraftmethod";
+  const FORM_ACTION = "https://buttondown.com/api/emails/embed-subscribe/thedraftmethod";
   for (const f of document.querySelectorAll("[data-form]")) {
     f.addEventListener("submit", e => {
       const msg = f.querySelector(".done");
